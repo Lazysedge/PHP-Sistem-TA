@@ -1,7 +1,4 @@
-<?php
+use App\Http\Controllers\PenetapanPengujiController;
 
-use Illuminate\Support\Facades\Route;
-
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/penetapan-penguji', [PenetapanPengujiController::class, 'index']);
+Route::post('/penetapan-penguji', [PenetapanPengujiController::class, 'store']);
